@@ -1,0 +1,39 @@
+https://usakowhity.github.io/PetApp2-portable/
+(日本語版)でのペット達への声掛け一覧
+ｎ2： お座り　待て
+ｎ3： 寝んね　お休み
+ｐ1： 遊んで　お散歩　行こう　行くよ
+ｐ2： 可愛い　お利口　いい子　よし　[ペット名]
+ｐ3： 伏せ
+ｐ4： お手
+ｐ5： ごはん　おいしい　おやつ
+ｐ6： お水　　水　　　
+ｐ7： トイレ　　おしっこ　　シー
+ｐ8： 持って来い　　おいで
+ｐ9： ハウス　おうち　　
+ｐ10： チン　立っち　
+ｐ11： お風呂　きれいきれい　
+ｐ12： 大好き
+
+
+https://github.com/usakowhity/PetApp3
+(英語版)でのペット達への声掛け一覧
+ｎ2： sit,  wait
+ｎ3： sleep,   go to sleep,  lie down
+ｐ1： play,  let's play,  come here
+ｐ2： good boy, good girl, happy,  joy; [name]
+ｐ3： down
+ｐ4： paw,  shake, hand
+ｐ5： meal,  food,  hungry, eat
+ｐ6： water,  drink,  thirsty　　　
+ｐ7： toilet,  bathroom,  pee,  poop
+ｐ8： fetch,  bring it,  get the ball
+ｐ9： house,  go home,  your house　
+ｐ10： stand,  stand up　
+ｐ11： bath,  groom,  brush　
+ｐ12： I love you,  love you,  miss you,  I missed you
+
+
+
+
+
